@@ -66,6 +66,9 @@ img {
     text-align: right;
     white-space: nowrap;
   }
+  .statement {
+    max-width: 54em;
+  }
 }
 
 @media screen and (min-width: 120em) {
@@ -320,6 +323,38 @@ footer .navbar {
    background-color: #9B1823;
  }
 
+ .availability {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    color: inherit;
+}
+
+.location,
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.location svg {
+    flex-shrink: 0;
+}
+
+.separator {
+    opacity: 0.5;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #22C55E;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
 /***************************** Marquee ************************************/
   .marquee-wrap{
     overflow:hidden;
@@ -344,6 +379,10 @@ footer .navbar {
     line-height: 1.2rem;
     color:#6E675E;
     white-space:nowrap;
+  }
+
+  .marquee-wrap:hover .marquee-track {
+    animation-play-state: paused;
   }
 
   .marquee-track img {
@@ -1269,5 +1308,8 @@ footer p {
   }
   .bento-item-5 {
     grid-column: span 1;
+  }
+  .statement {
+    max-width: 44em;
   }
 }
